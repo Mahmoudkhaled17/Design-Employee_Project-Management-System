@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System;
-using task3.Models;// عشان يشوف الموظفين والأقسام والمشاريع بتاعتنا
+using task3.Models;
 
 namespace task3
 {
